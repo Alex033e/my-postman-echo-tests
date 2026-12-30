@@ -16,7 +16,7 @@
 ## Локальный запуск
 1. Клонируйте репозиторий и перейдите в папку проекта:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Alex033e/my-postman-echo-tests/tree/main
    cd my-postman-echo-tests
    ```
 2. Установите зависимости:
